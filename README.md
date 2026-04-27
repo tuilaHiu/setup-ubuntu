@@ -1,6 +1,6 @@
-# Ubuntu Dev Setup
+# Dev Machine Setup
 
-Script này dùng để cài nhanh các ứng dụng và công cụ cơ bản cho một máy Ubuntu mới.
+Script này dùng để cài nhanh các ứng dụng và công cụ cơ bản cho một máy Ubuntu hoặc Fedora mới.
 
 ## Các app / tools sẽ được cài
 
@@ -55,6 +55,16 @@ Script này dùng để cài nhanh các ứng dụng và công cụ cơ bản ch
 
 ## Cách chạy
 
+### Ubuntu
+
 ```bash
-chmod +x ubuntu_dev_setup_v2.sh
-./ubuntu_dev_setup_v2.sh
+chmod +x set_up.sh
+./set_up.sh
+```
+
+### Fedora
+
+```bash
+chmod +x set_up_fedora.sh
+./set_up_fedora.sh
+```
